@@ -12,6 +12,7 @@ Implementación de la fase [Algorithms Pure](https://yorche3.github.io/programmi
 | [`data_structures_basics/`](data_structures_basics/) | ✅ | **Estructuras de datos fundamentales**: `node`, `linked-list`, `stack`, `queue`. / **Fundamental data structures**: `node`, `linked-list`, `stack`, `queue`. |
 | [`data_structures_advanced/`](data_structures_advanced/) | ✅ | **Estructuras de datos avanzadas**: `tree-node`, `binary-tree`, `neighbor-node`, `graph-node`, `graph`. / **Advanced data structures**: `tree-node`, `binary-tree`, `neighbor-node`, `graph-node`, `graph`. |
 | [`efficient_sort/`](efficient_sort/) | ✅ | **Ordenamientos eficientes** ($O(n \log n)$): `quick-sort`, `merge-sort`, `heap-sort`, `red-black-tree-sort`; heap plano y LLRB con nodos propios. / **Efficient sorting** ($O(n \log n)$): `quick-sort`, `merge-sort`, `heap-sort`, `red-black-tree-sort`; flat heap and LLRB with own nodes. |
+| [`distributed_sort/`](distributed_sort/) | ✅ | **Ordenamientos distribuidos** (enteros no negativos): `counting-sort`, `radix-sort`, `bucket-sort`, `shell-sort`. / **Distributed sorting** (non-negative integers): `counting-sort`, `radix-sort`, `bucket-sort`, `shell-sort`. |
 
 ---
 
@@ -25,6 +26,10 @@ ros run --load run-tests.lisp --eval '(uiop:quit)'
 
 # Ordenamientos eficientes / Efficient sorting (463 comprobaciones / checks)
 cd common-lisp/core/algorithms/efficient_sort
+ros run --load run-tests.lisp --eval '(uiop:quit)'
+
+# Ordenamientos distribuidos / Distributed sorting (32 comprobaciones / checks)
+cd common-lisp/core/algorithms/distributed_sort
 ros run --load run-tests.lisp --eval '(uiop:quit)'
 ```
 
